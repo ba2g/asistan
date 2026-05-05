@@ -1,0 +1,7 @@
+services:
+  asistan:
+    build: .
+    volumes:
+      - .:/app
+    # Ses dosyasını dışarıya (bilgisayarına) almak için:
+    # Docker içinde ses çalmak zordur, o yüzden dosyayı klasöre yazdırırız.
